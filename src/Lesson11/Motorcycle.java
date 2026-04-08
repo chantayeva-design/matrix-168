@@ -20,9 +20,9 @@ public class Motorcycle extends Vehicle {
 
     public double calculateFinalPrice(){
         if (hasSidecar){
-            return (getBasePrice()+1000);
+            return (basePrice+1000);
         }else
-            return getBasePrice();
+            return basePrice;
     }
 
 

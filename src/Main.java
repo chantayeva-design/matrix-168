@@ -1,6 +1,4 @@
-import Lesson11.Car;
-import Lesson11.Motorcycle;
-import Lesson11.Truck;
+import Mentor.CodeWars;
 
 import java.util.Random;
 import java.util.Scanner;
@@ -516,33 +514,35 @@ public class Main {
 //        cooperateCustomer.showCooperateCustomerInfo();
 
 
-        Car car = new Car("petrol", 4,
-                "Toyota", "Corolla",
-                2020, 20000, 500);
-
-        Motorcycle moto = new Motorcycle(
-                689, true, "Yamaha", "MT-07",
-                2022, 9000, 200);
-
-        Truck truck = new Truck(
-                60, 50,4, "Volvo", "FH",
-                2019, 50000, 1000);
-
-        System.out.println("---- CAR ----");
-        car.printInfo();
-        System.out.println("Final price: " + car.calculateFinalPrice());
-
-        System.out.println("\n---- MOTORCYCLE ----");
-        moto.printInfo();
-        System.out.println("Final price: " + moto.calculateFinalPrice());
-
-        System.out.println("\n---- TRUCK ----");
-        truck.printInfo();
-        System.out.println("Final price: " + truck.calculateFinalPrice());
-
-
+//        Car car = new Car("petrol", 4,
+//                "Toyota", "Corolla",
+//                2020, 20000, 500);
+//
+//        Motorcycle moto = new Motorcycle(
+//                689, true, "Yamaha", "MT-07",
+//                2022, 9000, 200);
+//
+//        Truck truck = new Truck(
+//                60, 50,4, "Volvo", "FH",
+//                2019, 50000, 1000);
+//
+//        System.out.println("---- CAR ----");
+//        car.printInfo();
+//        System.out.println("Final price: " + car.calculateFinalPrice());
+//
+//        System.out.println("\n---- MOTORCYCLE ----");
+//        moto.printInfo();
+//        System.out.println("Final price: " + moto.calculateFinalPrice());
+//
+//        System.out.println("\n---- TRUCK ----");
+//        truck.printInfo();
+//        System.out.println("Final price: " + truck.calculateFinalPrice());
 
 
+//        String result = Mentor.CodeWars.word ("salam dunya");
+//        System.out.println(result);
+int square = CodeWars.squareDigits(52);
+        System.out.println(square);
 
     }
 }

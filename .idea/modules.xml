@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/matrix-168.iml" filepath="$PROJECT_DIR$/matrix-168.iml" />
+      <module fileurl="file://$PROJECT_DIR$/matrix-168 demo.iml" filepath="$PROJECT_DIR$/matrix-168 demo.iml" />
     </modules>
   </component>
 </project>

@@ -7,7 +7,10 @@ public class Truck extends Vehicle {
 
 
 
-    public Truck(double loadCapacity, double maxCapacity, int axles, String brand, String model, int year, double basePrice, int discount) {
+    public Truck(double loadCapacity, double maxCapacity, int axles,
+                 String brand, String model, int year,
+                 double basePrice, int discount) {
+
         super(brand, model, year, basePrice, discount);
 
         //Bu hissəni başa düşmədim!!
@@ -28,7 +31,7 @@ public class Truck extends Vehicle {
     }
 
     public double calculateFinalPrice(){
-        return (getBasePrice() + loadCapacity * 1500 + axles * 800);
+        return (basePrice + loadCapacity * 1500 + axles * 800);
     }
 
 

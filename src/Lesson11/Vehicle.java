@@ -15,14 +15,14 @@ public class Vehicle {
         this.discount = discount;
     }
 
-    public void printInfo(){
+     public void printInfo(){
         System.out.println( "Brand: " + brand +
                 ", Model: " + model +
                 ", Year: " + year +
                 ", Base price: " + basePrice);
     }
 
-    public double getBasePrice(){
+     double calculateFinalPrice(){
         return basePrice-discount;
     }
 

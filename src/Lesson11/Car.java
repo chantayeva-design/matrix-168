@@ -17,6 +17,6 @@ public class Car extends Vehicle {
     }
 
     public double calculateFinalPrice(){
-       return (getBasePrice()+doors*500);
+       return (basePrice+doors*500);
     }
 }
