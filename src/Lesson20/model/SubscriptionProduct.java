@@ -1,0 +1,52 @@
+package Lesson20.model;
+
+
+import Lesson20.Enumlar.ProductCategory;
+import Lesson20.Exception.InvalidDiscountException;
+import Lesson20.Service.Discountable;
+
+public class SubscriptionProduct extends Product implements Discountable {
+    public int months;
+    boolean autoRenew;
+
+
+    SubscriptionProduct(long id, String name, double basePrice, ProductCategory category, int months, boolean autoRenew,
+                        String sku, int stock) {
+        super(id, name, basePrice, category, sku, stock);
+        this.months = months;
+        this.autoRenew = autoRenew;
+    }
+
+    double finalPrice(double basePrice, int months) {
+        double price = basePrice * months;
+        if (autoRenew) {
+            price *= 0.95;
+        }
+        return price;
+    }
+
+    public String getType(){
+        return "SUBSCRIPTION";
+    }
+    public double applyDiscount(double percent) {
+        if (percent < 0 || percent > 80) {
+            throw new InvalidDiscountException("Discount out of range: " + percent);
+        }
+        return finalPrice() * (1 - percent / 100);
+    }
+
+
+    double finalPrice(int extraMonths) {
+        double price = basePrice * (months + extraMonths);
+        if (autoRenew) {
+            price *= 0.95;
+        }
+        return price;
+    }
+
+
+    @Override
+    double finalPrice() {
+        return 0;
+    }
+}
